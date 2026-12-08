@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Montserrat",sans-serif;
+    background:linear-gradient(135deg,#4facfe,#00c6ff);
+    padding:40px;
+}
+
+.titulo{
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+}
+
+.titulo h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.titulo p{
+    font-size:20px;
+}
+
+h2{
+    text-align:center;
+    color:#316abb;
+    margin:40px 0 25px;
+    font-size:32px;
+}
+
+.contenedor{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:260px;
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:130px;
+    height:130px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #316abb;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:#316abb;
+    margin-bottom:12px;
+}
+
+.card p{
+    color:#555;
+    margin:8px 0;
+    line-height:1.5;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:18px;
+    background:#316abb;
+    color:white;
+    text-decoration:none;
+    padding:12px 28px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4f97;
+    transform:scale(1.05);
+}
+
+.volver{
+    text-align:center;
+    margin:50px 0 20px;
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:20px;
+    }
+
+    .titulo h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:26px;
+    }
+
+    .card{
+        width:100%;
+        max-width:320px;
+    }
+
+}
+.cantidad{
+    margin: 20px 0;
+    text-align: left;
+}
+
+.cantidad label{
+    font-weight: bold;
+    color: #333;
+}
+
+.cantidad input{
+    width: 80px;
+    padding: 8px;
+    margin-top: 8px;
+    border: 2px solid #0d6efd;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+}
